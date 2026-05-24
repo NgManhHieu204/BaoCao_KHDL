@@ -1,0 +1,13 @@
+# Bỏ qua các file rác tự sinh của Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bỏ qua cấu hình của IDE/Editor
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Bỏ qua các file hệ điều hành
+.DS_Store
+Thumbs.db
